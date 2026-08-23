@@ -4,3 +4,6 @@ Compile: `g++ src/raycast.cpp -o raycaster`
 
 ---
 *Released under the MIT License by Sassywow.*
+
+---
+*Released under the MIT License by alibasit-lgtm4.*
